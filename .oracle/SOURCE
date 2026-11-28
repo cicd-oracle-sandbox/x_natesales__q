@@ -1,0 +1,4 @@
+upstream: https://github.com/natesales/q
+commit: f04c66c623fb37292dd54d137b939c5523fc0edf
+license: GPL-3.0
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
